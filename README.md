@@ -47,8 +47,8 @@ I believe in learning by building. 🚀
 
 A collection of 30 Python examples, concepts, and interesting programming tricks from my YouTube Shorts series.
 
-[View Repository →]https://github.com/aman-coding1/30-Days-of-Python <br>
-[View Repository →]https://github.com/aman-coding1/Python-One_Liners
+[View Repository →]https://github.com/aman-coding1/30-Days-Python <br>
+[View Repository →]https://github.com/aman-coding1/Python-One-Liners
 
 ---
 
